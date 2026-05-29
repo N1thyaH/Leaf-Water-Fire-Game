@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Wars - Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Element Wars</h1>
+        <p class="subtitle">Pick your element and watch them battle!</p>
+
+        <!-- Selection Screen -->
+        <div id="selectionScreen">
+            <p class="selection-prompt">Choose your element:</p>
+            <div class="element-buttons">
+                <button class="element-btn" data-element="leaf" title="Leaf">🍃</button>
+                <button class="element-btn" data-element="fire" title="Fire">🔥</button>
+                <button class="element-btn" data-element="water" title="Water">💧</button>
+            </div>
+            <button class="btn-primary" id="startBtn" disabled style="margin-top: 20px;">Start Game</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen">
+            <div class="game-info">
+                <div class="element-indicator">
+                    <span>Your Pick:</span>
+                    <span class="indicator-icon" id="playerChoice"></span>
+                </div>
+                <div style="font-size: 1.2em; font-weight: bold;">Game Running...</div>
+                <button class="btn-speed" id="fastForwardBtn">⏩ 2x Speed</button>
+            </div>
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div class="stats">
+                <div class="stat-item">
+                    <span>🍃 Leaves:</span>
+                    <span class="stat-count" id="leafCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span>🔥 Fires:</span>
+                    <span class="stat-count" id="fireCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span>💧 Waters:</span>
+                    <span class="stat-count" id="waterCount">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="resultScreen">
+            <div id="resultBox" class="result-box"></div>
+            <div class="button-group">
+                <button class="btn-primary" id="playAgainBtn">Play Again</button>
+                <button class="btn-secondary" id="changeElementBtn">Choose Different Element</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
